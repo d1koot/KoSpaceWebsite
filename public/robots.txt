@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /secret
 Disallow: /countries
+Disallow: /flintry
 
 Sitemap: https://kosmos.day/sitemap.xml
