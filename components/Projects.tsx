@@ -1,5 +1,6 @@
 import { readdirSync } from 'fs'
 import { join } from 'path'
+import Starfield from './flintry/Starfield'
 import Showcase from './projects/Showcase'
 import { T } from './i18n'
 import { REPOS, type AppItem } from './projects/apps'
@@ -23,6 +24,7 @@ export default function Projects() {
   const apps = loadApps()
   return (
     <section id="projects" className="ka" aria-labelledby="apps-title">
+      <Starfield className="kv-stars" density={11000} />
       <div className="ka-head">
         <h2 id="apps-title" className="ka-title" data-rv>
           <span className="ka-get">Open</span>
