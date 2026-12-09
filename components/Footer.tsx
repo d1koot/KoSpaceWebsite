@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { T, CurrentLang } from './i18n'
+import Starfield from './flintry/Starfield'
 import { GITHUB_URL, REPOS } from './projects/apps'
 
 const link = 'text-base text-white/85 transition-colors hover:text-white hover:underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white'
@@ -21,7 +22,8 @@ const Col = ({ title, items }: { title: ReactNode; items: Item[] }) => (
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-black px-6 pb-12 pt-16 text-white">
+    <footer className="kf relative isolate border-t border-white/10 bg-black px-6 pb-12 pt-16 text-white">
+      <Starfield className="kv-stars" density={14000} />
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <a href="/" aria-label="KoSpace" className="inline-flex items-center gap-4 self-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
@@ -49,6 +51,7 @@ export default function Footer() {
           <Col title={<T k="f.nav" />} items={[
             [<T key="o" k="f.open" />, '/#projects'],
             [<T key="s" k="f.social" />, '/social'],
+            ['Flintry', '/flintry'],
           ]} />
           <Col title="GitHub" items={[
             ...REPOS.map((r): Item => [r.title, r.href, true]),
