@@ -62,9 +62,9 @@ public/              textures, flags, logo, _headers, _redirects
 
 ## License
 
-The code is released under the [MIT License](LICENSE).
+The website code is licensed under the [GNU General Public License v3.0 (GPL-3.0)](LICENSE).
 
-The **KoSpace name and logo** (`public/logo*.png`, the favicon files and `public/og.png`) are the identity of the project and are not covered by the MIT license: please do not use them to present your own work as KoSpace.
+The **KoSpace name and logo** (`public/logo*.png`, the favicon files and `public/og.png`) are the identity of the project and are not covered by this license. Please do not use them to present your own work as KoSpace.
 
 ## Credits
 
