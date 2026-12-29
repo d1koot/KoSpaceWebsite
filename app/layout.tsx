@@ -16,5 +16,5 @@ export const metadata: Metadata = {
 }
 export const viewport: Viewport = { themeColor: '#000000', colorScheme: 'dark' }
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <html lang="en" suppressHydrationWarning><head suppressHydrationWarning><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" /><script dangerouslySetInnerHTML={{ __html: `var l=document.createElement("link");l.rel="stylesheet";l.href=${JSON.stringify(FONTS)};document.head.appendChild(l)` }} /><noscript><link href={FONTS} rel="stylesheet" /></noscript></head><body suppressHydrationWarning><I18n>{children}</I18n></body></html>
+  return <html lang="en" suppressHydrationWarning><head suppressHydrationWarning><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" /><script dangerouslySetInnerHTML={{ __html: `var l=document.createElement("link");l.rel="stylesheet";l.href=${JSON.stringify(FONTS)};document.head.appendChild(l)` }} /><noscript><link href={FONTS} rel="stylesheet" /></noscript></head><body suppressHydrationWarning><I18n>{children}</I18n><script defer src="/tree.js" /></body></html>
 }
